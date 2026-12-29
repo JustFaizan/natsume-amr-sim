@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+crowd/cache/
+crowd/web/node_modules/
+crowd/frames3.pkl
+results/des/des_tl.npz
+figures/
+out/
+*.log

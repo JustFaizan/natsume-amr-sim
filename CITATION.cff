@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release below."
+title: "N.A.T.S.U.M.E. simulation code: discrete-event workflow model, analytical models and hospital-corridor crowd simulation"
+type: software
+authors:
+  - family-names: Khan
+    given-names: Faizan Ahmed
+    orcid: "https://orcid.org/0009-0005-7338-9437"
+  - family-names: Vashistha
+    given-names: Aditya
+  - family-names: Agrawal
+    given-names: Hanisha
+  - family-names: Atre
+    given-names: Namrata
+  - family-names: Tiwari
+    given-names: Kalyani
+license: MIT
+doi: 10.5281/zenodo.25631660
+version: 1.0.0
